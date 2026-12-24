@@ -1,5 +1,7 @@
 # AQI - Air Quality Index
 
+![GitHub License](https://img.shields.io/github/license/kreier/aqi)
+
 As of now we have 4 sensors installed that transmit data every 5 minutes and collect the measurements in a database. Two sensors are located in Nha Be (one indoors and one outdoors) and another one is located in Phy My Hung. Let's compare the PM 2.5 values from last year:
 
 ## Nha Be outdoor (12779556)
