@@ -86,8 +86,8 @@ void setup()
 //----------------------------------------------------------------------------------------------------------
 void loop()
 {
-  temperature = bmp085GetTemperature(bmp085ReadUT())/10;
-  pressure = bmp085GetPressure(bmp085ReadUP())/100;
+  temperature = bmp085GetTemperature(bmp085ReadUT())/10.0;
+  pressure = bmp085GetPressure(bmp085ReadUP())/100.0;
   pressureNN = pressure / pressureCorrection;
   lcd.setCursor(5,0);
   lcd.print("Temperatur:");

@@ -6,24 +6,24 @@ At the moment we have 3 sensors running in Ho Chi Minh City:
 
 Link to csv data: https://www.madavi.de/sensor/csvfiles.php?sensor=esp8266-12779556
 
-## 416796 Nha Be indoor since 2018-12-
+## 416796 Nha Be indoor since 2018-12
 
 Link to csv data: https://www.madavi.de/sensor/csvfiles.php?sensor=esp8266-416796
 
-## 1129419 Phu My Hung outdoor since 2018-04-
+## 1129419 Phu My Hung outdoor since 2018-04
 
-Link to csv data:
+Link to csv data: https://www.madavi.de/sensor/csvfiles.php?sensor=esp8266-1129419
 
 ## Data processing to sqlite3 with kaggle
 
 <img src="aqi-hcmc-2019-10-17.png" align="right">
 
-Using data science tools at kaggle like panda on python and jupyter notebook we can convert the CSV raw data into a database. The process incolves the following steps: 
+Using data science tools at kaggle like pandas in Python and Jupyter notebooks, we can convert the CSV raw data into a database. The process involves the following steps: 
 
 1. Import csv files.
-2. Run panda as pd.csv_import (../import/*) AS TABLE CREATE
+2. Run pandas `read_csv()` and write the parsed rows to a SQLite table.
 
-The finished 2018.db file can be found here:
+The 2018–2019 database file is not stored in this repository.
 
 Since data is now stored in double instead of string the whole 2018-2019 database for the three sensors is reduced from 913MByte to 24 MByte.
 
@@ -33,7 +33,7 @@ The sensors submit data every 145 seconds we collect a lot of data. For processi
 
 ## Visualization
 
-We use mathpyplot to visualize. Some results:
+We use matplotlib to visualize the collected sensor data. See the charts in the root [README.md](../README.md) and [docs/index.md](../docs/index.md).
 
 ## More data
 

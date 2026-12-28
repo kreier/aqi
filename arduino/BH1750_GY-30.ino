@@ -42,13 +42,11 @@ void BH1750_Init(int address){
 byte BH1750_Read(int address){
   
   byte i=0;
-  Wire.beginTransmission(address);
   Wire.requestFrom(address, 2);
-  while(Wire.available()){
+  while(Wire.available() && i < 2){
     buff[i] = Wire.read(); 
     i++;
   }
-  Wire.endTransmission();  
   return i;
 }
 

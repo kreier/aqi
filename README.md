@@ -2,7 +2,7 @@
 
 ![GitHub License](https://img.shields.io/github/license/kreier/aqi)
 
-As of now we have 4 sensors installed that transmit data every 5 minutes and collect the measurements in a database. Two sensors are located in Nha Be (one indoors and one outdoors) and another one is located in Phy My Hung. Let's compare the PM 2.5 values from last year:
+As of now we have 4 sensors installed that transmit data every 5 minutes and collect the measurements in a database. Two sensors are located in Nha Be (one indoors and one outdoors) and two are located in Phu My Hung (one indoors and one outdoors). Let's compare the PM 2.5 values from last year:
 
 ## Nha Be outdoor (12779556)
 
@@ -16,23 +16,23 @@ Here is [the link](https://api-rrd.madavi.de/grafana/d/GUaL5aZMz/pm-sensors?orgI
 
 Here is [the link](https://api-rrd.madavi.de/grafana/d/GUaL5aZMz/pm-sensors?orgId=1&theme=light&var-chipID=esp8266-8808591) to the dashboard for all the recent data.
 
-## Phy My Hung outdoor (1129419)
+## Phu My Hung outdoor (1129419)
 
-![Nha Be 2020](docs/phumy2020.png)
-
-Here is [the link](https://api-rrd.madavi.de/grafana/d/GUaL5aZMz/pm-sensors?orgId=1&var-chipID=esp8266-1129419) to the dashboard for all the recent data.
-
-## Phy My Hung indoor (1129419)
-
-![Nha Be 2020](docs/phumy2020.png)
+![Phu My Hung outdoor 2020](docs/phumy2020.png)
 
 Here is [the link](https://api-rrd.madavi.de/grafana/d/GUaL5aZMz/pm-sensors?orgId=1&var-chipID=esp8266-1129419) to the dashboard for all the recent data.
+
+## Phu My Hung indoor (4872940)
+
+![Phu My Hung indoor 2021](docs/phumy2.png)
+
+Here is [the link](https://api-rrd.madavi.de/grafana/d/q87EBfWGk/temperature-humidity-pressure?orgId=1&var-chipID=esp8266-4872940) to the dashboard for all the recent data.
 
 ## PM2.5 Nha Be (outdoor and indoor) and Phu My Hung outdoor, last 24 hours
 
 ![AISVN](https://www.madavi.de/sensor/images/sensor-esp8266-12779556-sds011-25-day.png)
 <img src="https://www.madavi.de/sensor/images/sensor-esp8266-8808591-sds011-25-day.png">
-![Phy My Hung](https://www.madavi.de/sensor/images/sensor-esp8266-1129419-sds011-25-day.png)
+![Phu My Hung](https://www.madavi.de/sensor/images/sensor-esp8266-1129419-sds011-25-day.png)
 
 ## Temperature
 
@@ -60,7 +60,7 @@ The air in Ho Chi Minh City is getting more and more polluted in recent years. C
 
 ## Measure and educate
 
-In order to understand the situation we want to build our own sensors and collect data. Building helps understand __WHAT__ AQI, PM10 and PM2.5 are and what the relation to our health is. The same time we learn __HOW__ to measure the quality of air. We will try to measure Ozon, PM2.5 and Carbon Monoxide.
+In order to understand the situation we want to build our own sensors and collect data. Building helps understand __WHAT__ AQI, PM10 and PM2.5 are and what the relation to our health is. At the same time we learn __HOW__ to measure the quality of air. We will try to measure Ozone, PM2.5 and Carbon Monoxide.
 
 1. [MQ-131](https://www.lazada.vn/products/mq-131-ozone-sensor-module-ozone-gas-detection-i334848456-s537210369.html?spm=a2o4n.searchlist.list.1.a2451d0cT7TbpJ&search=1) sensor with black cap for low concentration 390,000₫ 
 2. [GP2Y1010AU0F](https://icdayroi.com/cam-bien-bui-pm2-5gp2y1010au0f) PM2.5 sensor 102,000₫
@@ -87,24 +87,23 @@ Measure the AQI at AISVN and publish the data. This is the map with our data:
 
 Our Sensors:
 - [12779556](https://www.madavi.de/sensor/graph.php?sensor=esp8266-12779556-sds011) Outdoor sensor in Nha Be at the campus of the AISVN with [DHT22](https://www.madavi.de/sensor/graph.php?sensor=esp8266-12779556-dht)
-- [416796](https://www.madavi.de/sensor/graph.php?sensor=esp8266-1129419-sds011) Second sensor at AISVN, indoor in front of 407B as display - Micro NodeMCU 16pin, display, [DHT22](https://www.madavi.de/sensor/graph.php?sensor=esp8266-416796-dht)
-- [1129419](https://www.madavi.de/sensor/graph.php?sensor=esp8266-416796-sds011#l_week) Outdoor sensor in Quận 7, at Nội khu Hưng Phước 1, Tân Phong, Hồ Chí Minh, Vietnam with [DHT22]()
+- [416796](https://www.madavi.de/sensor/graph.php?sensor=esp8266-416796-sds011) Second sensor at AISVN, indoor in front of 407B as display - Micro NodeMCU 16pin, display, [DHT22](https://www.madavi.de/sensor/graph.php?sensor=esp8266-416796-dht)
+- [1129419](https://www.madavi.de/sensor/graph.php?sensor=esp8266-1129419-sds011) Outdoor sensor in Quận 7, at Nội khu Hưng Phước 1, Tân Phong, Hồ Chí Minh, Vietnam with [DHT22](https://www.madavi.de/sensor/graph.php?sensor=esp8266-1129419-dht)
 - [8808591](https://www.madavi.de/sensor/graph.php?sensor=esp8266-8808591-sds011) Nha Be indoor with Nova SDS011 and [DHT22](https://www.madavi.de/sensor/graph.php?sensor=esp8266-8808591-dht), NodeMCU wide
 - [3633371](https://www.madavi.de/sensor/graph.php?sensor=esp8266-3633371-dht) NodeMCU micro 16pin 1602 DHT22
-- [416796](https://www.madavi.de/sensor/graph.php?sensor=esp8266-416796-dht) NodeMCU narrow 30pin
 - [4872940](https://www.madavi.de/sensor/graph.php?sensor=esp8266-4872940-dht) NodeMCU narrow 30pin
-- [13455399]() NodeMCU on Arduino board without sensor
+- 13455399 NodeMCU on Arduino board without sensor
 
-The measurements of the last year(s) are stored in the database as zip filed. Further project: import (automatically?) into a sqlite database and analyze/visualize with jupyter.
+The measurements of the last year(s) are stored in the database as zip files. Further project: import (automatically?) into a sqlite database and analyze/visualize with jupyter.
 
 ## Sensor list 2020
 
-|                |  PM2.5 and PM10        |    Temp./Humidity      | WiFi               | Details            |
-|----------------|------------------------|------------------------|--------------------|--------------------|
-| Nha Be outdoor | [12779556](https://api-rrd.madavi.de/grafana/d/GUaL5aZMz/pm-sensors?orgId=1&theme=light&var-chipID=esp8266-12779556)  | [12779556](https://api-rrd.madavi.de/grafana/d/q87EBfWGk/temperature-humidity-pressure?orgId=1&var-chipID=esp8266-12779556) | [12779556](https://api-rrd.madavi.de/grafana/d/Fk6mw1WGz/wifi-signal?orgId=1&var-chipID=esp8266-12779556)  | Outdoor since 2019 |
-| AISVN indoor   | [8808591](https://api-rrd.madavi.de/grafana/d/GUaL5aZMz/pm-sensors?orgId=1&theme=light&var-chipID=esp8266-8808591)    | [8808591](https://api-rrd.madavi.de/grafana/d/q87EBfWGk/temperature-humidity-pressure?orgId=1&var-chipID=esp8266-8808591)  | [8808591](https://api-rrd.madavi.de/grafana/d/Fk6mw1WGz/wifi-signal?orgId=1&var-chipID=esp8266-8808591)         | Indoor since 2019  |
-| Phy My Hung    | [1129419](https://api-rrd.madavi.de/grafana/d/GUaL5aZMz/pm-sensors?orgId=1&theme=light&var-chipID=esp8266-1129419)    | [1129419](https://api-rrd.madavi.de/grafana/d/q87EBfWGk/temperature-humidity-pressure?orgId=1&var-chipID=esp8266-1129419)  | [1129419](https://api-rrd.madavi.de/grafana/d/Fk6mw1WGz/wifi-signal?orgId=1&var-chipID=esp8266-1129419)        | Outdoor since 2018 |
-| Phy My Hung indoor   |            | [4872940](https://api-rrd.madavi.de/grafana/d/q87EBfWGk/temperature-humidity-pressure?orgId=1&var-chipID=esp8266-4872940)  | [4872940](https://api-rrd.madavi.de/grafana/d/Fk6mw1WGz/wifi-signal?orgId=1&var-chipID=esp8266-4872940)        | Indoor since 2019 |
+|                    |  PM2.5 and PM10        |    Temp./Humidity      | WiFi               | Details            |
+|--------------------|------------------------|------------------------|--------------------|--------------------|
+| Nha Be outdoor     | [12779556](https://api-rrd.madavi.de/grafana/d/GUaL5aZMz/pm-sensors?orgId=1&theme=light&var-chipID=esp8266-12779556)  | [12779556](https://api-rrd.madavi.de/grafana/d/q87EBfWGk/temperature-humidity-pressure?orgId=1&var-chipID=esp8266-12779556) | [12779556](https://api-rrd.madavi.de/grafana/d/Fk6mw1WGz/wifi-signal?orgId=1&var-chipID=esp8266-12779556)  | Outdoor since 2019 |
+| AISVN indoor       | [8808591](https://api-rrd.madavi.de/grafana/d/GUaL5aZMz/pm-sensors?orgId=1&theme=light&var-chipID=esp8266-8808591)    | [8808591](https://api-rrd.madavi.de/grafana/d/q87EBfWGk/temperature-humidity-pressure?orgId=1&var-chipID=esp8266-8808591)  | [8808591](https://api-rrd.madavi.de/grafana/d/Fk6mw1WGz/wifi-signal?orgId=1&var-chipID=esp8266-8808591)         | Indoor since 2019  |
+| Phu My Hung        | [1129419](https://api-rrd.madavi.de/grafana/d/GUaL5aZMz/pm-sensors?orgId=1&theme=light&var-chipID=esp8266-1129419)    | [1129419](https://api-rrd.madavi.de/grafana/d/q87EBfWGk/temperature-humidity-pressure?orgId=1&var-chipID=esp8266-1129419)  | [1129419](https://api-rrd.madavi.de/grafana/d/Fk6mw1WGz/wifi-signal?orgId=1&var-chipID=esp8266-1129419)        | Outdoor since 2018 |
+| Phu My Hung indoor |                        | [4872940](https://api-rrd.madavi.de/grafana/d/q87EBfWGk/temperature-humidity-pressure?orgId=1&var-chipID=esp8266-4872940)  | [4872940](https://api-rrd.madavi.de/grafana/d/Fk6mw1WGz/wifi-signal?orgId=1&var-chipID=esp8266-4872940)        | Indoor since 2019 |
 
 ## Sensor list 2019
 
@@ -112,7 +111,7 @@ The measurements of the last year(s) are stored in the database as zip filed. Fu
 |----------------|------------------------|------------------------|--------------------|
 | Nha Be outdoor | [12779556](https://www.madavi.de/sensor/graph.php?sensor=esp8266-12779556-sds011)           | [12779556](https://www.madavi.de/sensor/graph.php?sensor=esp8266-12779556-dht)           | Outdoor since 2019 |
 | AISVN indoor   | [8808591](https://www.madavi.de/sensor/graph.php?sensor=esp8266-8808591-sds011)           | [8808591](https://www.madavi.de/sensor/graph.php?sensor=esp8266-8808591-dht)           | Indoor since 2019  |
-| Phy My Hung    | [1129419](https://www.madavi.de/sensor/graph.php?sensor=esp8266-1129419-sds011)           | [1129419](https://www.madavi.de/sensor/graph.php?sensor=esp8266-12779556-dht)           | Outdoor since 2018 |
+| Phu My Hung    | [1129419](https://www.madavi.de/sensor/graph.php?sensor=esp8266-1129419-sds011)           | [1129419](https://www.madavi.de/sensor/graph.php?sensor=esp8266-1129419-dht)           | Outdoor since 2018 |
 
 ## Video
 
@@ -122,3 +121,7 @@ Here is [the link](https://youtu.be/julMgNcVdVA).
 
 1. [Project on instructables](https://www.instructables.com/id/How-to-Interface-With-Optical-Dust-Sensor/) from 2016
 2. [Datasheet Sharp GP2Y1010AU0F](https://global.sharp/products/device/lineup/data/pdf/datasheet/gp2y1010au_appl_e.pdf)
+
+## License
+
+This repository is licensed under the [MIT License](LICENSE). Note that `arduino/BMP085_Test_LCD.ino` and `arduino/BMP085_Test_ino.ino` are derived from example code by Jim Lindblom (SparkFun Electronics) and Andreas Kriwanek, which is licensed under **CC BY-SA 3.0**.

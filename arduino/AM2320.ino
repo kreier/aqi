@@ -1,5 +1,5 @@
 #include <Wire.h>
-#define I2CADDR 0xB8 
+#define I2CADDR 0x5C   // 7-bit I2C address of AM2320 (8-bit address is 0xB8)
 #define READCMD 0x03   // Lesekommando war 0x03
 #define REGSTADDR 0x00 
 #define REGCOUNT 4
@@ -24,14 +24,14 @@ void loop() {
   // Read Command
   //
   Wire.beginTransmission(I2CADDR);
-  Wire.write(0x00);  // READCMD
-  Wire.write(0x00);  // REGSTADDR
-  //Wire.write(REGCOUNT);
+  Wire.write(READCMD);
+  Wire.write(REGSTADDR);
+  Wire.write(REGCOUNT);
   Wire.endTransmission();
   //
   // Waiting
   //
-  delay(1600); //>1.5ms
+  delay(2); //>1.5ms
   //
   // Read
   //

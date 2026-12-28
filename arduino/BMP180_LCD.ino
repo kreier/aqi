@@ -30,18 +30,18 @@ void setup()
   for(int i=0;i<10;i++) {
   do {
     status = pressure.startTemperature();
-  } while (status = 0);
+  } while (status == 0);
   delay(100);
   do {
     status = pressure.getTemperature(T1);
-  } while (status = 0);
+  } while (status == 0);
   do {
     status = pressure.startPressure(3);
-  } while (status = 0);
+  } while (status == 0);
   delay(100);
   do {
     status = pressure.getPressure(P1,T1);
-  } while (status = 0);
+  } while (status == 0);
   p0 = P1;
   lcd.clear();
   lcd.setCursor(0,1);
