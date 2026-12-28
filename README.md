@@ -1,5 +1,6 @@
 # AQI - Air Quality Index
 
+[![GitHub Release](https://img.shields.io/github/v/release/kreier/aqi)](https://github.com/kreier/aqi/releases)
 ![GitHub License](https://img.shields.io/github/license/kreier/aqi)
 
 As of now we have 4 sensors installed that transmit data every 5 minutes and collect the measurements in a database. Two sensors are located in Nha Be (one indoors and one outdoors) and two are located in Phu My Hung (one indoors and one outdoors). Let's compare the PM 2.5 values from last year:
@@ -28,23 +29,12 @@ Here is [the link](https://api-rrd.madavi.de/grafana/d/GUaL5aZMz/pm-sensors?orgI
 
 Here is [the link](https://api-rrd.madavi.de/grafana/d/q87EBfWGk/temperature-humidity-pressure?orgId=1&var-chipID=esp8266-4872940) to the dashboard for all the recent data.
 
-## PM2.5 Nha Be (outdoor and indoor) and Phu My Hung outdoor, last 24 hours
+## Live dashboards (PM2.5, Temperature & Humidity)
 
-![AISVN](https://www.madavi.de/sensor/images/sensor-esp8266-12779556-sds011-25-day.png)
-<img src="https://www.madavi.de/sensor/images/sensor-esp8266-8808591-sds011-25-day.png">
-![Phu My Hung](https://www.madavi.de/sensor/images/sensor-esp8266-1129419-sds011-25-day.png)
+> **Note:** The legacy static images from `www.madavi.de/sensor/images/` are no longer reachable. Use the live Grafana dashboards below instead.
 
-## Temperature
-
-<img src="https://www.madavi.de/sensor/images/sensor-esp8266-12779556-dht-1-day.png">
-<img src="https://www.madavi.de/sensor/images/sensor-esp8266-8808591-dht-1-day.png">
-<img src="https://www.madavi.de/sensor/images/sensor-esp8266-1129419-dht-1-day.png">
-
-## Humidity
-
-<img src="https://www.madavi.de/sensor/images/sensor-esp8266-12779556-dht-25-day.png">
-<img src="https://www.madavi.de/sensor/images/sensor-esp8266-8808591-dht-25-day.png">
-<img src="https://www.madavi.de/sensor/images/sensor-esp8266-1129419-dht-25-day.png">
+- **PM2.5 & PM10:** [Nha Be outdoor (12779556)](https://api-rrd.madavi.de/grafana/d/GUaL5aZMz/pm-sensors?orgId=1&theme=light&var-chipID=esp8266-12779556) · [Nha Be indoor (8808591)](https://api-rrd.madavi.de/grafana/d/GUaL5aZMz/pm-sensors?orgId=1&theme=light&var-chipID=esp8266-8808591) · [Phu My Hung outdoor (1129419)](https://api-rrd.madavi.de/grafana/d/GUaL5aZMz/pm-sensors?orgId=1&var-chipID=esp8266-1129419)
+- **Temperature & Humidity:** [Nha Be outdoor (12779556)](https://api-rrd.madavi.de/grafana/d/q87EBfWGk/temperature-humidity-pressure?orgId=1&var-chipID=esp8266-12779556) · [Nha Be indoor (8808591)](https://api-rrd.madavi.de/grafana/d/q87EBfWGk/temperature-humidity-pressure?orgId=1&var-chipID=esp8266-8808591) · [Phu My Hung outdoor (1129419)](https://api-rrd.madavi.de/grafana/d/q87EBfWGk/temperature-humidity-pressure?orgId=1&var-chipID=esp8266-1129419) · [Phu My Hung indoor (4872940)](https://api-rrd.madavi.de/grafana/d/q87EBfWGk/temperature-humidity-pressure?orgId=1&var-chipID=esp8266-4872940)
 
 
 
